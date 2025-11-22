@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{  
+    font-family: 'Poppins', sans-serif;
+    background: url(/img/bk_support.jpg);
+    
+}
+
+.container{
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+form{
+    /*Altura del formulario*/
+    /*padding: 50px 75px;*/
+    color: #4cafd9;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.166);
+    border-radius: 20px;
+    text-align: center;
+    width: 340px;
+}
+
+.us{
+    border: 200px;
+    margin-top: 50px;
+    
+    color: white;
+    font-size:10px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+
+.input-group{
+    display: grid;
+    flex-direction: column;
+    text-align: left;
+}
+
+h2{
+    color: #283629;
+    font-size: 35px;
+}
+
+label{
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+input, textarea{
+    padding:  17px 25px;
+    border-radius: 0px;
+    margin-bottom: 20px;
+    background-color: #edf8ff;
+    border: 2px solid#f0f3fa;
+    color: #283629;
+    outline: none;
+}
+
+input::placeholder, textarea::placeholder{
+    color: #b5c2ca;
+}
+
+.form-txt{
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.form-txt a {
+    color: #7697b2;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn{
+    font-size: 16px;
+    color: white;
+    border: 0;
+    border-radius: 0px;
+    background-color: #4cafd9;
+    box-shadow: 0 0 20px rgba(0, 220, 254, 0.4);
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: rgb(10, 73, 112); 
+}
+
+@media(max-width:991px) {
+    body {
+        padding: 30px;
+    }
+
+    form {
+        padding: 50px 30px;
+        width: 100%;
+    }
+
+    input {
+        padding: 15px;
+    }
+}

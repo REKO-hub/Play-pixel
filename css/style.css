@@ -1,0 +1,59 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    height: 100vh;
+    background-image: url(../img/BK.jpg);
+}
+
+form {
+    /*TAMANO DE LOS CUADROS DE FORMULARIO*/
+    width: 600px;
+    /*EL CUADRO ESTA TRANSPARENTE*/
+    background-color: #ffffff00;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 10px;
+    color: white;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 0px;
+}
+
+button {
+    background-color: #4c89af;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0px;
+    cursor: pointer;
+    width: 600px;
+}
+
+button:hover {
+    background-color: #80b8db;
+}
+
+.titulo{
+    display: flex;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 30px;
+    color: white;
+}
